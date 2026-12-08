@@ -99,6 +99,10 @@ function Studio({ resolution }: { resolution: number }) {
       <Lightformer form="rect" intensity={0.8} color="#dfe6ff" position={[5, 0.5, 2]} rotation-y={-Math.PI / 2.2} scale={[1.2, 6, 1]} />
       <Lightformer form="rect" intensity={2.5} color="#8b5cf6" position={[3, 1, -5]} rotation-y={Math.PI} scale={[6, 1.2, 1]} />
       <Lightformer form="ring" intensity={1.2} color="#a78bfa" position={[-2, -1, -4]} scale={2} />
+      {/* panels below and at the sides: the curved chrome edges pick them up as bright highlights */}
+      <Lightformer form="rect" intensity={0.9} color="#ffffff" position={[0, -6, 1.5]} target={[0, 0, 0]} scale={[12, 3, 1]} />
+      <Lightformer form="rect" intensity={1.6} color="#ffffff" position={[6, 0.5, -0.5]} target={[0, 0, 0]} scale={[1.6, 9, 1]} />
+      <Lightformer form="rect" intensity={1.3} color="#eef1ff" position={[-6, 0.5, -0.5]} target={[0, 0, 0]} scale={[1.6, 9, 1]} />
       {/* large soft panel behind the viewer: flat metal facing the camera reflects it, so the front reads as silver */}
       <Lightformer form="rect" intensity={0.9} color="#e9ecf5" position={[0, 0.5, 9]} target={[0, 0, 0]} scale={[12, 5, 1]} />
     </Environment>

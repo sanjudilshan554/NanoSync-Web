@@ -20,7 +20,7 @@ export const POSES: Record<Layout, Pose[]> = {
     pose({ ix: 1.6, iy: 0.12, iz: 0, irx: -0.1, iry: -0.42, irz: -0.16, is: 1, cx: 0, cy: 0.3, cz: 7.2, tx: 0.3, ty: 0.05, tz: 0, ring: 1, platform: 0, albums: 0, key: 1, rim: 1, glow: 1 }),
     pose({ ix: -1.45, iy: -0.42, iz: 0.3, irx: 0.34, iry: 0.5, irz: -0.6, is: 1.08, cx: -0.45, cy: 0.25, cz: 4.9, tx: -0.45, ty: -0.3, tz: 0, ring: 0.12, platform: 0, albums: 0, key: 1.35, rim: 1.7, glow: 0.35 }),
     pose({ ix: 1.6, iy: 0.08, iz: 0, irx: -0.02, iry: -0.1, irz: 0, is: 0.92, cx: 0, cy: 0.75, cz: 8.6, tx: 0.7, ty: -0.1, tz: 0, ring: 0, platform: 1, albums: 1, key: 1, rim: 0.9, glow: 0.7 }),
-    pose({ ix: 0, iy: 0.62, iz: 0, irx: -0.08, iry: -0.42, irz: 0.12, is: 0.82, cx: 0, cy: 0.45, cz: 7.8, tx: 0, ty: 0.3, tz: 0, ring: 1, platform: 0, albums: 0, key: 1, rim: 1.5, glow: 1.4 }),
+    pose({ ix: 0, iy: 0.62, iz: 0, irx: -0.42, iry: -0.42, irz: 0.12, is: 0.82, cx: 0, cy: 0.1, cz: 7.8, tx: 0, ty: 0.3, tz: 0, ring: 1, platform: 0, albums: 0, key: 1, rim: 1.5, glow: 1.4 }),
   ],
   tablet: [
     pose({ ix: 1.05, iy: 0.1, iz: 0, irx: -0.1, iry: -0.42, irz: -0.16, is: 0.9, cx: 0, cy: 0.3, cz: 8.4, tx: 0.15, ty: 0.05, tz: 0, ring: 1, platform: 0, albums: 0, key: 1, rim: 1, glow: 1 }),
