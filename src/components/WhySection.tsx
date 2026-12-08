@@ -10,7 +10,7 @@ const FIXES: { icon: ReactNode; title: string; text: string }[] = [
   {
     icon: <PhotosIcon />,
     title: 'Keep your photos, add new ones',
-    text: 'Photos already on the iPod stay. Add new ones in a click and NanoSync makes the exact sizes the iPod needs, without changing your originals.',
+    text: 'Photos already on the iPod stay. Add new ones in a click and PodLoader makes the exact sizes the iPod needs, without changing your originals.',
   },
   {
     icon: <FilmIcon />,
@@ -39,7 +39,7 @@ export function WhySection() {
     <section id="why" className="section why" aria-labelledby="why-title">
       <div className="section__inner">
         <div className="why__copy" data-reveal-group>
-          <p className="eyebrow eyebrow--line" data-reveal>Why NanoSync</p>
+          <p className="eyebrow eyebrow--line" data-reveal>Why PodLoader</p>
           <h2 id="why-title" className="h2" data-reveal>The iTunes problems, fixed.</h2>
           <p className="lead" data-reveal>
             Made for the iPod nano 3rd generation and the way it was built to sync, so the troubles of today's iTunes simply don't

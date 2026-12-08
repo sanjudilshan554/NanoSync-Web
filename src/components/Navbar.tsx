@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
 import { DOWNLOAD_URL } from '../config'
 import { DownloadIcon, Logo } from './Icons'
+import { SoundToggle } from './SoundToggle'
 
 const LINKS = [
   { id: 'home', label: 'Home' },
   { id: 'features', label: 'Features' },
-  { id: 'why', label: 'Why NanoSync' },
+  { id: 'why', label: 'Why PodLoader' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'app', label: 'The App' },
   { id: 'download', label: 'Download' },
@@ -37,9 +38,9 @@ export function Navbar() {
 
   return (
     <header className={`nav${scrolled ? ' nav--scrolled' : ''}`}>
-      <a className="nav__brand" href="#home" onClick={(e) => (e.preventDefault(), scrollToSection('home'))} aria-label="NanoSync home">
+      <a className="nav__brand" href="#home" onClick={(e) => (e.preventDefault(), scrollToSection('home'))} aria-label="PodLoader home">
         <Logo size={30} />
-        <span>NanoSync</span>
+        <span>PodLoader</span>
       </a>
       <nav className="nav__links" aria-label="Sections">
         {LINKS.map((l) => (
@@ -57,9 +58,12 @@ export function Navbar() {
           </a>
         ))}
       </nav>
-      <a className="btn btn--ghost btn--sm" href={DOWNLOAD_URL} download>
-        Get It Now <DownloadIcon size={16} />
-      </a>
+      <div className="nav__actions">
+        <SoundToggle />
+        <a className="btn btn--ghost btn--sm" href={DOWNLOAD_URL} download>
+          Get It Now <DownloadIcon size={16} />
+        </a>
+      </div>
     </header>
   )
 }

@@ -10,8 +10,8 @@ export function DownloadSection() {
           <div className="cta__brand" data-reveal>
             <Logo size={52} />
             <div>
-              <h2 id="download-title" className="cta__title">Get NanoSync Today</h2>
-              <p className="cta__text">Download and start your musical journey.</p>
+              <h2 id="download-title" className="cta__title">Get PodLoader</h2>
+              <p className="cta__text">Drop your music onto your iPod nano.</p>
             </div>
           </div>
           <div className="cta__action" data-reveal>

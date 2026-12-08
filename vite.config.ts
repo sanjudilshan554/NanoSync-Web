@@ -1,7 +1,7 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// BASE_PATH lets the site live under a sub-path, e.g. BASE_PATH=/NanoSync/ for GitHub Pages.
+// BASE_PATH lets the site live under a sub-path, e.g. BASE_PATH=/PodLoader/ for GitHub Pages.
 export default defineConfig({
   base: process.env.BASE_PATH || '/',
   plugins: [react()],

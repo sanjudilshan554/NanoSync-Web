@@ -74,10 +74,10 @@ export function AppShowcase({ reduced }: { reduced: boolean }) {
                 srcSet={`${src(s.id, 960)} 960w, ${src(s.id)} 1600w`}
                 sizes="(max-width: 1099px) 92vw, 760px"
                 width={1600}
-                height={826}
+                height={841}
                 loading="lazy"
                 decoding="async"
-                alt={i === active ? `NanoSync ${s.label} screen` : ''}
+                alt={i === active ? `PodLoader ${s.label} screen` : ''}
                 aria-hidden={i !== active}
               />
             ))}

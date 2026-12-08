@@ -5,7 +5,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <p>
-        © {new Date().getFullYear()} NanoSync · Developed by{' '}
+        © {new Date().getFullYear()} PodLoader · Developed by{' '}
         <a href={DEVELOPER_URL} target="_blank" rel="noreferrer" className="footer__dev">
           Sanju Dilshan
         </a>
@@ -17,7 +17,7 @@ export function Footer() {
         <GithubIcon /> Source on GitHub
       </a>
       <p className="footer__legal">
-        NanoSync is an independent project and is not affiliated with or endorsed by Apple Inc. iPod and iTunes are trademarks of Apple Inc.
+        Music: "Relaxing" by AtlasAudio. PodLoader is an independent project and is not affiliated with or endorsed by Apple Inc. iPod and iTunes are trademarks of Apple Inc.
       </p>
     </footer>
   )

@@ -26,10 +26,10 @@ export const GithubIcon = ({ size = 16 }: P) => (
   </svg>
 )
 
-/** The NanoSync app logo. */
+/** The PodLoader app logo. */
 export const Logo = ({ size = 28 }: P) => <img src={`${import.meta.env.BASE_URL}logo.png`} width={size} height={size} alt="" className="logo-img" />
 
-// "Why NanoSync" icons
+// "Why PodLoader" icons
 export const UnlinkIcon = ({ size = 22 }: P) => (
   <svg {...base(size)}><path d="M9 7H7a5 5 0 0 0 0 10h2" /><path d="M15 7h2a5 5 0 0 1 4.6 3" /><path d="M15 17h2" /><path d="m4 4 16 16" /></svg>
 )
@@ -50,4 +50,7 @@ export const ShieldIcon = ({ size = 22 }: P) => (
 )
 export const GlobeIcon = ({ size = 16 }: P) => (
   <svg {...base(size)}><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></svg>
+)
+export const SyncIcon = ({ size = 24 }: P) => (
+  <svg {...base(size)}><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8" /><path d="M4 3.5V8h4.5" /><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16" /><path d="M20 20.5V16h-4.5" /></svg>
 )

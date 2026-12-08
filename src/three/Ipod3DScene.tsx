@@ -145,7 +145,7 @@ function FloorGlow() {
   useFrame(() => {
     if (!mesh.current) return
     mesh.current.position.set(live.ix, FLOOR_Y + 0.004, live.iz)
-    mat.opacity = 0.55 * live.glow * motion.intro
+    mat.opacity = 0.55 * live.glow * motion.intro * (1 + 0.6 * motion.beat)
   })
   return (
     <mesh ref={mesh} rotation-x={-Math.PI / 2} scale={[5.5, 3.2, 1]} material={mat}>

@@ -42,12 +42,13 @@ export function OrbitalRing({ radius = 1.85 }: { radius?: number }) {
   useFrame((_, dt) => {
     if (!group.current || !spin.current) return
     group.current.position.set(live.ix, live.iy, live.iz)
-    const s = live.is * (0.92 + 0.08 * motion.intro)
+    const s = live.is * (0.92 + 0.08 * motion.intro) * (1 + 0.025 * motion.beat)
     group.current.scale.setScalar(s)
     if (!motion.reduced) spin.current.rotation.z -= dt * 0.35
     const vis = live.ring * motion.intro
     group.current.visible = vis > 0.01
-    layers.forEach((l) => (l.mat.opacity = l.opacity * vis))
+    const pulse = 1 + 0.9 * motion.beat
+    layers.forEach((l) => (l.mat.opacity = Math.min(1, l.opacity * vis * pulse)))
   })
 
   return (

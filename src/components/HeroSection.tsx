@@ -6,18 +6,20 @@ export function HeroSection() {
     <section id="home" className="section hero" aria-labelledby="hero-title">
       <div className="section__inner hero__inner">
         <div className="hero__copy">
-          <p className="eyebrow eyebrow--wide" data-intro="label">Timeless music. Forever.</p>
+          <p className="eyebrow eyebrow--wide" data-intro="label">No iTunes needed</p>
           <h1 id="hero-title" className="hero__title" data-intro="title">
-            <span className="hero__word">iPod</span>
-            <span className="hero__sub">in a new dimension</span>
+            <span className="hero__word">PodLoader</span>
+            <span className="hero__sub">Drop your music onto your iPod nano.</span>
           </h1>
           <p className="lead" data-intro="desc">
-            Experience the iconic iPod like never before with stunning 3D visuals and smooth animations.
+            Drag in songs, videos and photos, press Sync, and they're on your iPod nano 3rd generation. No iTunes, no
+            driver hunting, no damaged libraries.
           </p>
-          <div data-intro="cta">
+          <div className="hero__cta" data-intro="cta">
             <a className="btn btn--glow" href={DOWNLOAD_URL} download>
-              <DownloadIcon /> <span>Download Now</span> <ArrowRightIcon />
+              <DownloadIcon /> <span>Download for Windows</span> <ArrowRightIcon />
             </a>
+            <span className="hero__meta">Free · Windows 10 and 11</span>
           </div>
         </div>
       </div>

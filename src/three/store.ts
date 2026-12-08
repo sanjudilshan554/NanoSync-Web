@@ -40,7 +40,7 @@ export const POSES: Record<Layout, Record<SectionId, Pose>> = {
   },
   // portrait phones: the iPod sits in the upper half, text below it
   mobile: {
-    home: pose({ ix: 0, iy: 1.05, iz: 0, irx: -0.08, iry: -0.38, irz: -0.12, is: 0.78, cx: 0, cy: 0.3, cz: 9.6, tx: 0, ty: 0.2, tz: 0, ring: 1, platform: 0, albums: 0, key: 1, rim: 1, glow: 1 }),
+    home: pose({ ix: 0, iy: 1.5, iz: 0, irx: -0.08, iry: -0.38, irz: -0.12, is: 0.64, cx: 0, cy: 0.3, cz: 9.6, tx: 0, ty: 0.2, tz: 0, ring: 1, platform: 0, albums: 0, key: 1, rim: 1, glow: 1 }),
     features: pose({ ix: 0.1, iy: 1.05, iz: 0.4, irx: 0.34, iry: 0.5, irz: -0.55, is: 0.95, cx: 0, cy: 0.5, cz: 7.4, tx: 0, ty: 0.45, tz: 0, ring: 0.12, platform: 0, albums: 0, key: 1.35, rim: 1.7, glow: 0.35 }),
     why: pose({ ix: 0, iy: 1.5, iz: -0.4, irx: 0.06, iry: -0.95, irz: 0.1, is: 0.62, cx: 0, cy: 0.4, cz: 9.8, tx: 0, ty: 0.3, tz: 0, ring: 0.55, platform: 0, albums: 0, key: 1.15, rim: 1.8, glow: 0.8 }),
     gallery: pose({ ix: 0, iy: 1.15, iz: 0, irx: -0.02, iry: -0.1, irz: 0, is: 0.68, cx: 0, cy: 0.8, cz: 11.4, tx: 0, ty: 0.25, tz: 0, ring: 0, platform: 1, albums: 1, key: 1, rim: 0.9, glow: 0.7 }),
@@ -61,6 +61,8 @@ export const motion = {
   mouseX: 0,
   mouseY: 0,
   reduced: false,
+  /** 0..1, the level of the background music (0 when it is off); the orbit ring and floor glow pulse with it */
+  beat: 0,
 }
 
 export const FLOOR_Y = -1.6

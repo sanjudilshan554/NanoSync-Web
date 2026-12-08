@@ -1,14 +1,14 @@
-import { BatteryIcon, FeatherIcon, MusicIcon } from './Icons'
+import { DownloadIcon, MusicIcon, SyncIcon } from './Icons'
 
 const FEATURES = [
-  { icon: <MusicIcon />, title: 'Your Music', rest: 'Anywhere' },
-  { icon: <FeatherIcon />, title: 'Lightweight', rest: 'Design' },
-  { icon: <BatteryIcon />, title: 'Long Battery', rest: 'Life' },
+  { icon: <DownloadIcon size={24} />, title: 'Drop your', rest: 'files in' },
+  { icon: <SyncIcon />, title: 'Sync in', rest: 'one click' },
+  { icon: <MusicIcon />, title: 'Play it on', rest: 'your iPod' },
 ]
 
 export function FeatureHighlights() {
   return (
-    <ul className="features">
+    <ol className="features">
       {FEATURES.map((f) => (
         <li key={f.title} className="feature" data-reveal>
           <span className="feature__icon">{f.icon}</span>
@@ -19,6 +19,6 @@ export function FeatureHighlights() {
           </span>
         </li>
       ))}
-    </ul>
+    </ol>
   )
 }
