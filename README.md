@@ -1,0 +1,43 @@
+# NanoSync website
+
+The landing page for NanoSync: a scroll-driven 3D presentation of the iPod, ending in the download.
+
+Built with Vite, React, TypeScript, three.js (React Three Fiber + Drei) and GSAP ScrollTrigger.
+
+## Run it
+
+```
+npm install
+npm run dev        # development server at http://localhost:5173
+npm run build      # production files in dist/
+npm run preview    # serve dist/ at http://localhost:4173
+```
+
+## Download link
+
+The Download buttons point to `release/NanoSync-Setup.exe` in the GitHub repository. To use another address,
+copy `.env.example` to `.env` and change `VITE_DOWNLOAD_URL`, then build again. The link only works for visitors
+once the repository is public.
+
+To host the site under a sub-path (for example GitHub Pages at `/NanoSync/`), build with `BASE_PATH=/NanoSync/`.
+
+## How it is put together
+
+| Folder / file | What it does |
+| --- | --- |
+| `src/three/store.ts` | The four scroll poses (iPod, camera, lights) per layout: desktop, tablet, mobile |
+| `src/animation/ScrollAnimationController.ts` | The master scroll timeline, text reveals and the page-load intro |
+| `src/three/Ipod3DScene.tsx` | The fixed 3D stage: lights, studio reflections, floor, camera rig |
+| `src/three/IpodModel.tsx` | The iPod, modelled in code (no model file) |
+| `src/three/OrbitalRing.tsx`, `Platform.tsx`, `AlbumPanels.tsx` | The purple orbit, gallery stage and floating album screens |
+| `src/three/textures.ts`, `albums.ts` | Screen, click wheel and placeholder album art, drawn on canvas |
+| `src/components/` | Navbar and the four page sections |
+| `src/styles/global.css` | All styling |
+
+The scroll timeline writes target values; the scene eases towards them every frame and adds the intro, idle
+float and pointer follow on top, so mouse effects never fight the scroll animation. Scrolling up plays it all
+in reverse. With "reduce motion" switched on in the OS, the intro, float, pointer effects and text animations
+are turned off.
+
+To replace the procedural iPod with a real model, load a GLB in `IpodModel.tsx` (for example with Drei's
+`useGLTF`) and keep the outer `group`: the animation moves that group, not the model inside it.
