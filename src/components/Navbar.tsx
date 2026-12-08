@@ -5,7 +5,9 @@ import { DownloadIcon, Logo } from './Icons'
 const LINKS = [
   { id: 'home', label: 'Home' },
   { id: 'features', label: 'Features' },
+  { id: 'why', label: 'Why NanoSync' },
   { id: 'gallery', label: 'Gallery' },
+  { id: 'app', label: 'The App' },
   { id: 'download', label: 'Download' },
 ]
 

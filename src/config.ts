@@ -7,3 +7,6 @@ export const DOWNLOAD_URL: string =
 
 /** Project page (source code, releases). */
 export const REPO_URL: string = import.meta.env.VITE_REPO_URL || 'https://github.com/sanjudilshan554/NanoSync'
+
+/** The developer's portfolio. */
+export const DEVELOPER_URL = 'https://sanjudilshan.online/'

@@ -5,6 +5,8 @@ import { DownloadSection } from './components/DownloadSection'
 import { HeroSection } from './components/HeroSection'
 import { MusicGallerySection } from './components/MusicGallerySection'
 import { Navbar } from './components/Navbar'
+import { AppShowcase } from './components/AppShowcase'
+import { WhySection } from './components/WhySection'
 import { layoutFor, motion, type Layout } from './three/store'
 
 // the 3D scene (three.js) is a separate chunk, loaded after the page text is on screen
@@ -67,7 +69,9 @@ export default function App() {
       <main>
         <HeroSection />
         <DesignSection />
+        <WhySection />
         <MusicGallerySection featured={turn} onNext={() => setTurn((t) => t + 1)} />
+        <AppShowcase reduced={reduced} />
         <DownloadSection />
       </main>
     </>

@@ -4,11 +4,11 @@
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useEffect, useLayoutEffect } from 'react'
-import { motion, POSES, target, type Layout } from '../three/store'
+import { motion, POSES, SECTION_IDS, target, type Layout } from '../three/store'
 
 gsap.registerPlugin(ScrollTrigger)
 
-export const SECTION_IDS = ['home', 'features', 'gallery', 'download'] as const
+export { SECTION_IDS }
 
 const pageTop = (el: HTMLElement) => el.getBoundingClientRect().top + window.scrollY
 
@@ -19,7 +19,7 @@ export function useSceneScrollTimeline(layout: Layout, reduced: boolean) {
     const build = () => {
       tl?.scrollTrigger?.kill()
       tl?.kill()
-      const poses = POSES[layout]
+      const poses = SECTION_IDS.map((id) => POSES[layout][id])
       const sections = SECTION_IDS.map((id) => document.getElementById(id)!)
       const vh = window.innerHeight
       const total = Math.max(1, document.documentElement.scrollHeight - vh)

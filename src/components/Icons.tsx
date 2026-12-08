@@ -28,3 +28,26 @@ export const GithubIcon = ({ size = 16 }: P) => (
 
 /** The NanoSync app logo. */
 export const Logo = ({ size = 28 }: P) => <img src={`${import.meta.env.BASE_URL}logo.png`} width={size} height={size} alt="" className="logo-img" />
+
+// "Why NanoSync" icons
+export const UnlinkIcon = ({ size = 22 }: P) => (
+  <svg {...base(size)}><path d="M9 7H7a5 5 0 0 0 0 10h2" /><path d="M15 7h2a5 5 0 0 1 4.6 3" /><path d="M15 17h2" /><path d="m4 4 16 16" /></svg>
+)
+export const PhotosIcon = ({ size = 22 }: P) => (
+  <svg {...base(size)}><rect x="3" y="5" width="15" height="13" rx="2.5" /><path d="M6.5 5V4a1 1 0 0 1 1-1H20a1 1 0 0 1 1 1v11.5a1 1 0 0 1-1 1h-2" /><circle cx="8" cy="10" r="1.5" /><path d="m3 16 4-4 4.5 4.5 2-2L18 18" /></svg>
+)
+export const FilmIcon = ({ size = 22 }: P) => (
+  <svg {...base(size)}><rect x="2.5" y="5" width="13" height="14" rx="2.5" /><path d="m15.5 10 6-3.5v11l-6-3.5" /><path d="M7 12h4M9 10v4" /></svg>
+)
+export const UsbIcon = ({ size = 22 }: P) => (
+  <svg {...base(size)}><path d="M12 3v15" /><circle cx="12" cy="19.5" r="1.8" /><path d="m9 6 3-3 3 3" /><path d="M12 13 7.5 10.5V8" /><rect x="6.3" y="6" width="2.4" height="2.4" rx=".4" /><path d="m12 11 4.5-2V7" /><circle cx="16.5" cy="6" r="1.2" /></svg>
+)
+export const BoltIcon = ({ size = 22 }: P) => (
+  <svg {...base(size)}><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z" /></svg>
+)
+export const ShieldIcon = ({ size = 22 }: P) => (
+  <svg {...base(size)}><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12 2.2 2.2 4.4-4.4" /></svg>
+)
+export const GlobeIcon = ({ size = 16 }: P) => (
+  <svg {...base(size)}><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></svg>
+)

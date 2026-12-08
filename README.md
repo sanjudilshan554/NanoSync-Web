@@ -25,13 +25,14 @@ To host the site under a sub-path (for example GitHub Pages at `/NanoSync/`), bu
 
 | Folder / file | What it does |
 | --- | --- |
-| `src/three/store.ts` | The four scroll poses (iPod, camera, lights) per layout: desktop, tablet, mobile |
+| `src/three/store.ts` | The page sections in order (`SECTION_IDS`) and one scroll pose per section (iPod, camera, lights) for each layout: desktop, tablet, mobile. A new section needs its id here and a pose in every layout |
 | `src/animation/ScrollAnimationController.ts` | The master scroll timeline, text reveals and the page-load intro |
 | `src/three/Ipod3DScene.tsx` | The fixed 3D stage: lights, studio reflections, floor, camera rig |
 | `src/three/IpodModel.tsx` | The iPod, modelled in code (no model file) |
 | `src/three/OrbitalRing.tsx`, `Platform.tsx`, `AlbumPanels.tsx` | The purple orbit, gallery stage and floating album screens |
 | `src/three/textures.ts`, `albums.ts` | Screen, click wheel and placeholder album art, drawn on canvas |
-| `src/components/` | Navbar and the four page sections |
+| `src/components/` | Navbar and the page sections: hero, design, Why NanoSync, music gallery, the app (screenshots), download |
+| `public/screenshots/` | Screenshots of the desktop app (1600 px and 960 px JPEGs; the iPod ID is blurred) |
 | `src/styles/global.css` | All styling |
 
 The scroll timeline writes target values; the scene eases towards them every frame and adds the intro, idle

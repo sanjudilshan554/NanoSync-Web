@@ -165,7 +165,7 @@ export default function Ipod3DScene({ layout, album, turn, onReady }: Props) {
     return () => document.removeEventListener('visibilitychange', onVis)
   }, [])
 
-  const gallery = POSES[layout][2]
+  const gallery = POSES[layout].gallery
   const platformY = gallery.iy - (IPOD.H / 2) * gallery.is - 0.14
   const anchor: [number, number, number] = [gallery.ix, platformY, 0]
 
